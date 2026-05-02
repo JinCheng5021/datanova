@@ -177,7 +177,7 @@ def load_web_traffic() -> pd.DataFrame:
     return pd.read_csv(_path("web_traffic.csv"), parse_dates=["date"])
 
 
-#HÀM TIỆN ÍCH (Utility merges)
+# HÀM TIỆN ÍCH (Utility merges)
 
 
 def get_orders_with_geo() -> pd.DataFrame:

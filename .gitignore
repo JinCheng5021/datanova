@@ -1,7 +1,12 @@
 # Data
 data/raw/
-data/processed/
-data/external/
+data/submission/
+
+# Figures
+figure/model/
+figure/orders/
+figure/quantity/
+figure/sales/
 
 # Models
 models/*.json
@@ -16,5 +21,3 @@ venv/
 .vscode/
 .idea/
 
-# Submissions
-submissions/*.csv
