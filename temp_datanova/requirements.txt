@@ -1,8 +1,0 @@
-pandas
-numpy
-xgboost
-lightgbm
-scikit-learn
-matplotlib
-lunardate
-seaborn
